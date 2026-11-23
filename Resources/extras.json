@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-02T16:22:29Z",
+ "lastUpdated": "2026-11-23T18:45:08Z",
  "note": "Conferences the upstream PaperRush dataset does not cover yet, plus deadline patches for conferences it covers only partially. Merged on top of upstream at runtime: a normal entry yields to upstream once it appears there, while an entry with \"mode\": \"patch\" adds its deadlines to the upstream entry.",
  "conferences": [
   {
@@ -332,15 +332,6 @@
    },
    "deadlines": [
     {
-     "type": "paper",
-     "label": "ARR Submission (January 2027 Cycle)",
-     "date": "2027-01-04T23:59:00-12:00",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "sourceUrl": "https://2027.aclweb.org"
-    },
-    {
      "type": "tutorial",
      "label": "Tutorials",
      "date": "2027-08-17",
@@ -371,7 +362,7 @@
     "Commitment deadline, notification of acceptance, and camera-ready deadline are currently TBA."
    ],
    "isEstimated": false,
-   "datesTBD": false
+   "datesTBD": true
   },
   {
    "id": "acm-mm-2027",
@@ -414,6 +405,16 @@
      "status": "upcoming",
      "estimated": true,
      "sourceUrl": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    {
+     "type": "conference",
+     "label": "Conference Dates",
+     "date": "2027-11-08",
+     "endDate": "2027-11-12",
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://2027.acmmm.org/"
     }
    ],
    "links": {
@@ -422,8 +423,8 @@
    },
    "info": {},
    "notes": [
-    "Only the host city (Hong Kong) is announced; 2027.acmmm.org is still a placeholder.",
-    "Deadlines are estimated from the ACM MM 2026 schedule and are not confirmed."
+    "Conference venue has been announced as AsiaWorld-Expo.",
+    "Detailed schedule dates for 2027 are still pending."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -828,8 +829,8 @@
    },
    "info": {},
    "notes": [
-    "Pre-conference events are scheduled for 2–3 October 2027 at the School of Science–NKUA.",
-    "Main conference events take place 4–7 October 2027 at the Megaron Athens International Conference Center."
+    "Pre-conference events including workshops, tutorials, and the Doctoral Consortium take place on October 2-3, 2027 at the School of Science–NKUA.",
+    "Registration details and calls for papers are upcoming."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1026,134 +1027,6 @@
    "datesTBD": false
   },
   {
-   "id": "interspeech-2027",
-   "name": "INTERSPEECH",
-   "fullName": "Conference of the International Speech Communication Association",
-   "year": 2027,
-   "category": "speech",
-   "website": "https://interspeech2027.org",
-   "brandColor": "#FF6347",
-   "location": {
-    "city": "São Paulo",
-    "country": "Brazil",
-    "flag": "🇧🇷",
-    "venue": "Mercado Livre Arena Pacaembu"
-   },
-   "deadlines": [
-    {
-     "type": "event",
-     "label": "Call for Challenges",
-     "date": "2026-11-03",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "event",
-     "label": "Call for Special Sessions",
-     "date": "2026-11-10",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "event",
-     "label": "Call for Satellite Events",
-     "date": "2027-01-08",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "tutorial",
-     "label": "Call for Tutorials",
-     "date": "2027-02-05",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "paper",
-     "label": "Paper Submission",
-     "date": "2027-02-09",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "supplementary",
-     "label": "Paper Update",
-     "date": "2027-02-16",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "event",
-     "label": "Call for Show & Tell",
-     "date": "2027-03-09",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "notification",
-     "label": "Acceptance Notification",
-     "date": "2027-06-02",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "camera",
-     "label": "Camera-Ready",
-     "date": "2027-06-09",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    },
-    {
-     "type": "conference",
-     "label": "Main Conference",
-     "date": "2027-08-29",
-     "endDate": "2027-09-02",
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://interspeech2027.org/"
-    }
-   ],
-   "links": {
-    "official": "https://interspeech2027.org",
-    "dates": "https://interspeech2027.org/important-dates/",
-    "cfp": "https://interspeech2027.org/call-for-papers/"
-   },
-   "info": {},
-   "notes": [
-    "All current schedule dates have been verified against the official website."
-   ],
-   "isEstimated": false,
-   "datesTBD": false
-  },
-  {
    "id": "iros-2027",
    "name": "IROS",
    "fullName": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
@@ -1185,7 +1058,8 @@
    },
    "info": {},
    "notes": [
-    "Sponsorship and exhibition information will be available from the first week of December."
+    "Sponsorship and exhibition opportunities will be available from the first week of December.",
+    "General inquiries and registration details are to be announced."
    ],
    "isEstimated": false,
    "datesTBD": true
@@ -1572,7 +1446,8 @@
    },
    "info": {},
    "notes": [
-    "Dates for short, demo, resource, reproducibility, and perspective papers, as well as tutorial and workshop proposals, are currently TBA."
+    "Short, demo, resource, and proposal deadlines are currently TBA.",
+    "Conference week events span tutorials, workshops, and ICTIR alongside the main conference."
    ],
    "isEstimated": false,
    "datesTBD": false
