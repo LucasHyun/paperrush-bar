@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-23T18:45:08Z",
+ "lastUpdated": "2026-11-30T19:34:58Z",
  "note": "Conferences the upstream PaperRush dataset does not cover yet, plus deadline patches for conferences it covers only partially. Merged on top of upstream at runtime: a normal entry yields to upstream once it appears there, while an entry with \"mode\": \"patch\" adds its deadlines to the upstream entry.",
  "conferences": [
   {
@@ -244,6 +244,16 @@
      "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
     },
     {
+     "type": "event",
+     "label": "Contributions to the Doctoral Consortium Submission Opens",
+     "date": "2026-11-08",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
      "type": "paper",
      "label": "Blue Sky Ideas Paper Submission",
      "date": "2026-11-12",
@@ -264,9 +274,79 @@
      "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
     },
     {
+     "type": "notification",
+     "label": "Workshop Proposal Decision Notification",
+     "date": "2026-11-28",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "notification",
+     "label": "Blue Sky Ideas Phase 1 early notification",
+     "date": "2026-11-30",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "Deadline for Workshop Announcement",
+     "date": "2026-12-05",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "paper",
+     "label": "Competition Proposal Deadline",
+     "date": "2026-12-05",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "Deadline for Posting Workshop Call for Papers",
+     "date": "2026-12-09",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "Deadline for Publishing Workshop Websites",
+     "date": "2026-12-09",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
      "type": "tutorial",
      "label": "Tutorial Proposal Submission",
      "date": "2026-12-10",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "paper",
+     "label": "AAAI Fast Tracks Submission Deadline",
+     "date": "2026-12-11",
      "endDate": null,
      "status": "upcoming",
      "estimated": false,
@@ -284,6 +364,96 @@
      "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
     },
     {
+     "type": "notification",
+     "label": "Competition Proposal Notification",
+     "date": "2026-12-24",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "paper",
+     "label": "Demonstrations Submission deadline",
+     "date": "2026-12-27",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "notification",
+     "label": "Tutorial Organizer Notifications",
+     "date": "2026-12-30",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "abstract",
+     "label": "Contributions to the Doctoral Consortium Abstract Deadline",
+     "date": "2026-12-31",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "rebuttal",
+     "label": "Blue Sky Ideas Rebuttal period",
+     "date": "2027-01-04",
+     "endDate": "2027-01-07",
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "Blue Sky Ideas Reviewer discussion period",
+     "date": "2027-01-08",
+     "endDate": "2027-01-14",
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "paper",
+     "label": "Contributions to the Doctoral Consortium Submission Deadline",
+     "date": "2027-01-08",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "notification",
+     "label": "Blue Sky Ideas Phase 2 author notification",
+     "date": "2027-01-21",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "paper",
+     "label": "Recommended Workshop Paper Submission Deadline",
+     "date": "2027-01-24",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
      "type": "camera",
      "label": "Camera-Ready Paper",
      "date": "2027-01-25T23:59:00-12:00",
@@ -291,6 +461,116 @@
      "status": "upcoming",
      "estimated": false,
      "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
+    },
+    {
+     "type": "notification",
+     "label": "Demonstrations Author notification",
+     "date": "2027-01-27",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "notification",
+     "label": "AAAI Fast Tracks Decision Notification",
+     "date": "2027-02-01",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "notification",
+     "label": "Contributions to the Doctoral Consortium Author Notification",
+     "date": "2027-02-01",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "Tutorial site Available on the Web",
+     "date": "2027-02-10",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "camera",
+     "label": "Blue Sky Ideas Camera-ready submission",
+     "date": "2027-02-11",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "camera",
+     "label": "AAAI Fast Tracks Camera-Ready Deadline",
+     "date": "2027-02-11",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "camera",
+     "label": "Demonstrations Camera-ready paper submission deadline",
+     "date": "2027-02-11",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "camera",
+     "label": "Contributions to the Doctoral Consortium Camera-Ready Deadline",
+     "date": "2027-02-11",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "notification",
+     "label": "Recommended Workshop Paper Decision Notification Deadline",
+     "date": "2027-02-28",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "AAMAS 2027 Early Registration Deadline",
+     "date": "2027-03-17",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": true,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+     "type": "event",
+     "label": "AAAI Fast Tracks Author Registration Deadline",
+     "date": "2027-03-31",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
     },
     {
      "type": "conference",
@@ -309,10 +589,10 @@
    },
    "info": {},
    "notes": [
-    "Main track submission dates and conference dates are confirmed on the official pages.",
-    "Additional deadlines for workshops, tutorials, and special tracks are available."
+    "Blue Sky Ideas author registration deadline remains to be determined.",
+    "Sponsorship opportunities are yet to be announced."
    ],
-   "isEstimated": false,
+   "isEstimated": true,
    "datesTBD": false
   },
   {
@@ -359,7 +639,8 @@
    },
    "info": {},
    "notes": [
-    "Commitment deadline, notification of acceptance, and camera-ready deadline are currently TBA."
+    "Commitment deadline, notification of acceptance, and camera-ready deadlines are currently TBA.",
+    "The main conference takes place from August 20 to 22, 2027."
    ],
    "isEstimated": false,
    "datesTBD": true
@@ -423,8 +704,8 @@
    },
    "info": {},
    "notes": [
-    "Conference venue has been announced as AsiaWorld-Expo.",
-    "Detailed schedule dates for 2027 are still pending."
+    "Conference dates and venue for ACM MM 2027 are confirmed.",
+    "Detailed 2027 submission deadlines are not yet officially published on the 2027 site."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -586,6 +867,26 @@
      "estimated": false,
      "timeUnknown": true,
      "sourceUrl": "https://2027.coling-iccl.org/calls/main_conference_papers/"
+    },
+    {
+     "type": "tutorial",
+     "label": "Tutorials",
+     "date": "2027-05-09",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://2027.coling-iccl.org/"
+    },
+    {
+     "type": "workshop",
+     "label": "Workshops",
+     "date": "2027-05-13",
+     "endDate": "2027-05-14",
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://2027.coling-iccl.org/"
     }
    ],
    "links": {
@@ -594,7 +895,8 @@
    },
    "info": {},
    "notes": [
-    "The ARR submission deadline for main conference papers has been added."
+    "Tutorials, main conference, and workshop dates have been updated.",
+    "Exact venue details remain unannounced."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -752,8 +1054,8 @@
    },
    "info": {},
    "notes": [
-    "Dates for Workshops and Tutorials remain to be determined.",
-    "Author response and author-reviewer discussion are now separate stages."
+    "Workshop and tutorial dates are still TBD.",
+    "Author response and author-reviewer discussion are conducted as two separate stages."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -829,8 +1131,8 @@
    },
    "info": {},
    "notes": [
-    "Pre-conference events including workshops, tutorials, and the Doctoral Consortium take place on October 2-3, 2027 at the School of Science–NKUA.",
-    "Registration details and calls for papers are upcoming."
+    "Pre-conference events including workshops, tutorials, and the Doctoral Consortium take place on October 2-3, 2027.",
+    "Registration details and further program schedules remain unannounced."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -907,7 +1209,7 @@
    },
    "info": {},
    "notes": [
-    "Research track and journal track submission deadlines for 2027 are currently estimated based on previous edition patterns."
+    "Exact 2027 research and journal track submission dates are yet to be updated on the 2027 pages and remain estimated from previous cycles."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -1021,7 +1323,7 @@
    },
    "info": {},
    "notes": [
-    "Paper submission deadline and conference dates are confirmed on the official page."
+    "Exact deadline times and subsequent notification or camera-ready dates remain unannounced."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1058,8 +1360,7 @@
    },
    "info": {},
    "notes": [
-    "Sponsorship and exhibition opportunities will be available from the first week of December.",
-    "General inquiries and registration details are to be announced."
+    "Sponsorship and exhibition details are expected to be available from the first week of December."
    ],
    "isEstimated": false,
    "datesTBD": true
@@ -1292,7 +1593,7 @@
    },
    "info": {},
    "notes": [
-    "Main conference dates and deadlines are confirmed via the official pages."
+    "Conference location is San Francisco, California."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1349,8 +1650,8 @@
    },
    "info": {},
    "notes": [
-    "Main track deadlines are currently estimated based on previous year schedules.",
-    "Conference dates and venue are officially announced."
+    "Main track deadlines are currently estimated based on previous year patterns.",
+    "Conference dates and venue are officially confirmed."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -1446,8 +1747,7 @@
    },
    "info": {},
    "notes": [
-    "Short, demo, resource, and proposal deadlines are currently TBA.",
-    "Conference week events span tutorials, workshops, and ICTIR alongside the main conference."
+    "The 50th Anniversary edition of SIGIR will take place July 19-24, 2027 in San Jose, California."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1840,7 +2140,8 @@
    },
    "info": {},
    "notes": [
-    "Workshops, tutorials, and Web4All events take place on May 10-11, 2027."
+    "The main conference takes place from May 12 to May 14, 2027.",
+    "Workshops, tutorials, and Web4All events are scheduled for May 10–11, 2027."
    ],
    "isEstimated": false,
    "datesTBD": false
