@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T19:34:58Z",
+ "lastUpdated": "2026-12-07T20:01:26Z",
  "note": "Conferences the upstream PaperRush dataset does not cover yet, plus deadline patches for conferences it covers only partially. Merged on top of upstream at runtime: a normal entry yields to upstream once it appears there, while an entry with \"mode\": \"patch\" adds its deadlines to the upstream entry.",
  "conferences": [
   {
@@ -81,111 +81,6 @@
    "notes": [
     "3DV 2028 has not been announced; host city is unknown.",
     "Dates are inferred from 3DV 2027 shifted 364 days. The conference has been drifting later each year, so April 2028 could just as well be March."
-   ],
-   "isEstimated": true,
-   "datesTBD": true
-  },
-  {
-   "id": "aaai-2028",
-   "name": "AAAI",
-   "fullName": "AAAI Conference on Artificial Intelligence",
-   "year": 2028,
-   "category": "ml",
-   "website": "https://aaai.org/conference/aaai/",
-   "brandColor": "#00008B",
-   "location": {
-    "city": "TBD",
-    "country": "TBD",
-    "flag": "🌍",
-    "venue": null
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract Submission",
-     "date": "2027-07-20T23:59:00-12:00",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "paper",
-     "label": "Paper Submission",
-     "date": "2027-07-27T23:59:00-12:00",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "supplementary",
-     "label": "Supplementary Material and Code",
-     "date": "2027-07-30T23:59:00-12:00",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "notification",
-     "label": "Phase 1 Notification",
-     "date": "2027-09-23",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": true,
-     "timeUnknown": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "rebuttal",
-     "label": "Author Feedback Period",
-     "date": "2027-10-18",
-     "endDate": "2027-10-24",
-     "status": "upcoming",
-     "estimated": true,
-     "timeUnknown": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "notification",
-     "label": "Author Notification",
-     "date": "2027-11-29",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": true,
-     "timeUnknown": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "camera",
-     "label": "Camera-Ready Deadline",
-     "date": "2027-12-13",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": true,
-     "timeUnknown": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    },
-    {
-     "type": "conference",
-     "label": "Main Conference",
-     "date": "2028-02-15",
-     "endDate": "2028-02-22",
-     "status": "upcoming",
-     "estimated": true,
-     "timeUnknown": true,
-     "sourceUrl": "https://aaai.org/conference/aaai/aaai-27/"
-    }
-   ],
-   "links": {
-    "official": "https://aaai.org/conference/aaai/",
-    "previousEdition": "https://aaai.org/conference/aaai/aaai-27/"
-   },
-   "info": {},
-   "notes": [
-    "AAAI-28 has not been announced; host city and dates are unknown.",
-    "Dates are inferred from AAAI-27 shifted 364 days. AAAI-26's submissions fell a week later in the year, so expect drift of about a week."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -589,8 +484,7 @@
    },
    "info": {},
    "notes": [
-    "Blue Sky Ideas author registration deadline remains to be determined.",
-    "Sponsorship opportunities are yet to be announced."
+    "All main track and supporting track dates for the 2027 edition have been confirmed via the official pages."
    ],
    "isEstimated": true,
    "datesTBD": false
@@ -612,23 +506,39 @@
    },
    "deadlines": [
     {
-     "type": "tutorial",
-     "label": "Tutorials",
-     "date": "2027-08-17",
+     "type": "notification",
+     "label": "Reviewer registration",
+     "date": "2027-01-06T23:59:00-12:00",
      "endDate": null,
      "status": "upcoming",
      "estimated": false,
-     "timeUnknown": true,
      "sourceUrl": "https://2027.aclweb.org"
     },
     {
-     "type": "workshop",
-     "label": "Workshops",
-     "date": "2027-08-18",
-     "endDate": "2027-08-19",
+     "type": "notification",
+     "label": "ARR reviews & meta-reviews available",
+     "date": "2027-03-09T23:59:00-12:00",
+     "endDate": null,
      "status": "upcoming",
      "estimated": false,
-     "timeUnknown": true,
+     "sourceUrl": "https://2027.aclweb.org"
+    },
+    {
+     "type": "paper",
+     "label": "Commitment deadline",
+     "date": "2027-03-15T23:59:00-12:00",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "sourceUrl": "https://2027.aclweb.org"
+    },
+    {
+     "type": "paper",
+     "label": "Withdrawal deadline",
+     "date": "2027-05-21T23:59:00-12:00",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
      "sourceUrl": "https://2027.aclweb.org"
     }
    ],
@@ -639,11 +549,10 @@
    },
    "info": {},
    "notes": [
-    "Commitment deadline, notification of acceptance, and camera-ready deadlines are currently TBA.",
-    "The main conference takes place from August 20 to 22, 2027."
+    "All deadlines are set to 11.59 pm UTC -12h (anywhere on earth)."
    ],
    "isEstimated": false,
-   "datesTBD": true
+   "datesTBD": false
   },
   {
    "id": "acm-mm-2027",
@@ -704,8 +613,8 @@
    },
    "info": {},
    "notes": [
-    "Conference dates and venue for ACM MM 2027 are confirmed.",
-    "Detailed 2027 submission deadlines are not yet officially published on the 2027 site."
+    "The exact venue is confirmed as AsiaWorld-Expo.",
+    "Most submission and notification dates remain estimated based on previous schedules."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -895,8 +804,7 @@
    },
    "info": {},
    "notes": [
-    "Tutorials, main conference, and workshop dates have been updated.",
-    "Exact venue details remain unannounced."
+    "Main conference dates have been updated to May 10–12, 2027."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1054,8 +962,7 @@
    },
    "info": {},
    "notes": [
-    "Workshop and tutorial dates are still TBD.",
-    "Author response and author-reviewer discussion are conducted as two separate stages."
+    "Exact dates for Workshops and Tutorials remain to be determined."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1076,9 +983,109 @@
    },
    "deadlines": [
     {
+     "type": "workshop",
+     "label": "Workshops proposal deadline",
+     "date": "2027-02-15",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "tutorial",
+     "label": "Tutorials proposal deadline",
+     "date": "2027-02-15",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "tutorial",
+     "label": "Tutorials notification to proposers",
+     "date": "2027-03-15",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "event",
+     "label": "Journals eligibility window opens",
+     "date": "2027-03-15",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "workshop",
+     "label": "Workshops notification to proposers",
+     "date": "2027-03-30",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
      "type": "paper",
      "label": "Full Paper Submission",
      "date": "2027-04-14",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "tutorial",
+     "label": "Tutorials websites online",
+     "date": "2027-04-15",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "abstract",
+     "label": "Main Track abstract submission",
+     "date": "2027-04-26",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "abstract",
+     "label": "PAIS abstract submission",
+     "date": "2027-04-26",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "paper",
+     "label": "Main Track full paper submission",
+     "date": "2027-04-30",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "paper",
+     "label": "PAIS full paper submission",
+     "date": "2027-04-30",
      "endDate": null,
      "status": "upcoming",
      "estimated": false,
@@ -1096,6 +1103,26 @@
      "sourceUrl": "https://ecai2027.org/"
     },
     {
+     "type": "paper",
+     "label": "PAIS demo track submission",
+     "date": "2027-05-20",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "notification",
+     "label": "Main Track Phase 1 notification",
+     "date": "2027-06-11",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
      "type": "rebuttal",
      "label": "Rebuttal Period",
      "date": "2027-06-15",
@@ -1106,9 +1133,109 @@
      "sourceUrl": "https://ecai2027.org/"
     },
     {
+     "type": "rebuttal",
+     "label": "Main Track author response period",
+     "date": "2027-06-26",
+     "endDate": "2027-06-30",
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "event",
+     "label": "Journals eligibility window closes",
+     "date": "2027-06-30",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
      "type": "notification",
      "label": "Author Notification",
      "date": "2027-07-15",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "notification",
+     "label": "Main Track Phase 2 notification",
+     "date": "2027-07-16",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "notification",
+     "label": "PAIS final paper notification",
+     "date": "2027-07-16",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "notification",
+     "label": "PAIS demo track notification",
+     "date": "2027-07-16",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "notification",
+     "label": "Journals paper notification",
+     "date": "2027-07-16",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "workshop",
+     "label": "Workshops review transfer deadline",
+     "date": "2027-07-21",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "workshop",
+     "label": "Workshops programme deadline",
+     "date": "2027-07-26",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "workshop",
+     "label": "Workshops final notification",
+     "date": "2027-07-31",
+     "endDate": null,
+     "status": "upcoming",
+     "estimated": false,
+     "timeUnknown": true,
+     "sourceUrl": "https://ecai2027.org/"
+    },
+    {
+     "type": "tutorial",
+     "label": "Tutorials final notification",
+     "date": "2027-09-01",
      "endDate": null,
      "status": "upcoming",
      "estimated": false,
@@ -1131,8 +1258,8 @@
    },
    "info": {},
    "notes": [
-    "Pre-conference events including workshops, tutorials, and the Doctoral Consortium take place on October 2-3, 2027.",
-    "Registration details and further program schedules remain unannounced."
+    "Detailed submission schedule and deadlines for Main Track, PAIS, workshops, and tutorials have been updated.",
+    "Pre-conference events take place at the School of Science–NKUA from October 2-3, 2027."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1209,7 +1336,7 @@
    },
    "info": {},
    "notes": [
-    "Exact 2027 research and journal track submission dates are yet to be updated on the 2027 pages and remain estimated from previous cycles."
+    "Conference dates and location are confirmed for Eindhoven, Netherlands."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -1283,52 +1410,6 @@
    "datesTBD": true
   },
   {
-   "id": "icra-2028",
-   "name": "ICRA",
-   "fullName": "IEEE International Conference on Robotics and Automation",
-   "year": 2028,
-   "category": "robotics",
-   "website": "https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-64236/",
-   "brandColor": "#DB2777",
-   "location": {
-    "city": "Guadalajara",
-    "country": "Mexico",
-    "flag": "🇲🇽",
-    "venue": "Expo Guadalajara"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper Submission",
-     "date": "2027-08-16",
-     "endDate": null,
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-64236/"
-    },
-    {
-     "type": "conference",
-     "label": "Main Conference",
-     "date": "2028-05-15",
-     "endDate": "2028-05-19",
-     "status": "upcoming",
-     "estimated": false,
-     "timeUnknown": true,
-     "sourceUrl": "https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-64236/"
-    }
-   ],
-   "links": {
-    "official": "https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-64236/"
-   },
-   "info": {},
-   "notes": [
-    "Exact deadline times and subsequent notification or camera-ready dates remain unannounced."
-   ],
-   "isEstimated": false,
-   "datesTBD": false
-  },
-  {
    "id": "iros-2027",
    "name": "IROS",
    "fullName": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
@@ -1360,7 +1441,8 @@
    },
    "info": {},
    "notes": [
-    "Sponsorship and exhibition details are expected to be available from the first week of December."
+    "Sponsorship and exhibition details are expected starting mid-January.",
+    "Paper submission deadlines and other specific calls are not yet announced."
    ],
    "isEstimated": false,
    "datesTBD": true
@@ -1593,7 +1675,7 @@
    },
    "info": {},
    "notes": [
-    "Conference location is San Francisco, California."
+    "Main conference dates are confirmed for June 1-5, 2027."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -1636,8 +1718,8 @@
     {
      "type": "conference",
      "label": "Main Conference",
-     "date": "2027-08-23",
-     "endDate": "2027-08-27",
+     "date": "2027-08-24",
+     "endDate": "2027-08-26",
      "status": "upcoming",
      "estimated": false,
      "timeUnknown": true,
@@ -1650,8 +1732,8 @@
    },
    "info": {},
    "notes": [
-    "Main track deadlines are currently estimated based on previous year patterns.",
-    "Conference dates and venue are officially confirmed."
+    "Main conference dates updated to August 24–26, 2027.",
+    "Specific 2027 submission deadlines are not yet announced on the official pages."
    ],
    "isEstimated": true,
    "datesTBD": true
@@ -1747,7 +1829,8 @@
    },
    "info": {},
    "notes": [
-    "The 50th Anniversary edition of SIGIR will take place July 19-24, 2027 in San Jose, California."
+    "Retrospective program details are currently TBA.",
+    "The 50th anniversary conference dates are confirmed for July 19-24, 2027."
    ],
    "isEstimated": false,
    "datesTBD": false
@@ -2140,8 +2223,8 @@
    },
    "info": {},
    "notes": [
-    "The main conference takes place from May 12 to May 14, 2027.",
-    "Workshops, tutorials, and Web4All events are scheduled for May 10–11, 2027."
+    "The Industry Showcase submission deadline has been extended to 7 January 2027.",
+    "Main conference dates are scheduled for 12-14 May 2027, with workshops and tutorials on 10-11 May 2027."
    ],
    "isEstimated": false,
    "datesTBD": false
